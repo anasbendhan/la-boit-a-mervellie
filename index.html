@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Site cinématique interactif sur La Boîte à Merveilles d'Ahmed Sefrioui, réalisé en HTML, CSS et JavaScript."
+    />
+    <title>La Boîte à Merveilles | Expérience Cinématique</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" data-loader>
+      <div class="loader-box"></div>
+      <p>Ouverture de la boîte...</p>
+    </div>
+
+    <canvas class="particle-canvas" data-particles></canvas>
+    <div class="cursor-light" data-cursor-light></div>
+
+    <header class="site-header" data-header>
+      <a href="#home" class="brand">La Boîte</a>
+      <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" data-nav>
+        <a href="#intro">Introduction</a>
+        <a href="#author">Auteur</a>
+        <a href="#chapters">Chapitres</a>
+        <a href="#characters">Personnages</a>
+        <a href="#themes">Analyse</a>
+        <a href="#videos">Vidéos</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-bg">
+          <div class="medina">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="lantern l1"></div>
+          <div class="lantern l2"></div>
+          <div class="lantern l3"></div>
+          <div class="smoke s1"></div>
+          <div class="smoke s2"></div>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Moroccan magical realism</p>
+          <h1>La Boîte à Merveilles</h1>
+          <p class="hero-subtitle">Voyage dans les souvenirs d'enfance d'Ahmed Sefrioui</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#chapters">Explorer les chapitres</a>
+            <a class="btn ghost" href="#videos">Expérience vidéo</a>
+            <button class="btn sound" type="button" data-sound>Ambiance sonore</button>
+          </div>
+        </div>
+
+        <div class="magic-wrap reveal" data-tilt>
+          <div class="magic-box" data-box>
+            <div class="box-lid"></div>
+            <div class="box-body"></div>
+            <div class="box-glow"></div>
+            <div class="treasure t1"></div>
+            <div class="treasure t2"></div>
+            <div class="treasure t3"></div>
+          </div>
+          <div class="magic-caption">
+            <span>Interactive object</span>
+            <strong>La mémoire s'ouvre comme un coffret de lumière.</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section" id="intro">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Introduction</p>
+          <h2>Un roman autobiographique transformé en expérience immersive.</h2>
+        </div>
+        <div class="intro-grid">
+          <article class="glass-card reveal">
+            <h3>Le roman</h3>
+            <p>
+              Publié en 1954, <em>La Boîte à Merveilles</em> raconte l'enfance de Sidi Mohammed dans
+              la médina de Fès. Le récit mélange quotidien populaire, pauvreté, rites, voisinage,
+              école coranique et imagination intime.
+            </p>
+          </article>
+          <article class="illustration-card reveal" data-tilt>
+            <div class="ai-illustration medina-art"></div>
+            <p>AI visual placeholder: Dar Chouafa, zellige, lanternes et boîte lumineuse.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="author section" id="author">
+        <div class="portrait reveal" data-tilt>
+          <div class="portrait-orb">AS</div>
+          <p>Ahmed Sefrioui</p>
+        </div>
+        <div class="author-copy reveal">
+          <p class="eyebrow">About Ahmed Sefrioui</p>
+          <h2>Une voix fondatrice de la littérature marocaine d'expression française.</h2>
+          <div class="timeline">
+            <div><span>1915</span> Naissance à Fès.</div>
+            <div><span>1954</span> Publication de La Boîte à Merveilles.</div>
+            <div><span>2004</span> Disparition à Rabat.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapters section" id="chapters">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Chapter presentation</p>
+          <h2>12 chapitres, 12 scènes cinématiques.</h2>
+        </div>
+        <div class="chapter-list" data-chapters></div>
+      </section>
+
+      <section class="characters section" id="characters">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Characters</p>
+          <h2>Les visages qui habitent Dar Chouafa.</h2>
+        </div>
+        <div class="character-grid" data-characters></div>
+        <div class="relation-map reveal">
+          <span>Sidi Mohammed</span>
+          <i></i>
+          <span>Famille</span>
+          <i></i>
+          <span>Voisinage</span>
+          <i></i>
+          <span>Médina</span>
+        </div>
+      </section>
+
+      <section class="themes section" id="themes">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Themes and analysis</p>
+          <h2>Analyse interactive des grands thèmes.</h2>
+        </div>
+        <div class="theme-grid" data-themes></div>
+      </section>
+
+      <section class="videos section" id="videos">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Video experience</p>
+          <h2>Interface vidéo moderne pour chaque chapitre.</h2>
+        </div>
+        <div class="video-rail" data-videos></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>La Boîte à Merveilles</p>
+      <span>devloper -anas ✔✔<span>
+      <div class="footer-links">
+        <a href="#home">anaskokab50@gmail.com</a>
+       >
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
